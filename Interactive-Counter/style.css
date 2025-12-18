@@ -1,0 +1,25 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+.counter-container {
+  text-align: center;
+}
+
+#count {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
